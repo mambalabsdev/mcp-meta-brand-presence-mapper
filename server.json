@@ -3,7 +3,7 @@
   "name": "com.mambabuilt/mcp-meta-brand-presence-mapper",
   "title": "Instagram Facebook Brand Presence Mapper",
   "description": "Resolve a company domain to Instagram, Threads and Facebook accounts and counts.",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "repository": {
     "url": "https://github.com/mambalabsdev/mcp-meta-brand-presence-mapper",
     "source": "github"
@@ -25,6 +25,12 @@
           "format": "string"
         }
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mambabuilt.com/meta-brand-presence-mapper/mcp"
     }
   ]
 }
