@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs **Instagram Facebook Brand Presence Mapper** actor on Apify.
 
+![Instagram Facebook Brand Presence Mapper output sample](docs/screenshots/meta-brand-presence-mapper.png)
+
 Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts.
 
 ## What it does
