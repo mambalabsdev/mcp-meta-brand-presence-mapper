@@ -215,7 +215,7 @@ server.registerTool(
   {
     title: "Map Instagram Threads and Facebook Presence",
     description:
-      "Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts, as one flat Clay ready row. The Threads handle is derived from the resolved Instagram handle at no extra discovery cost. Instagram and Threads counts are rounded by Meta and the row carries both the rounded integer and the platform's own display string. Facebook is best effort: Meta serves a login wall to anonymous clients, so blocked is a normal answer there and never a zero. Read only; requires an APIFY_TOKEN and consumes Apify credits per call.",
+      "Resolve a company domain to its Instagram, Threads and Facebook accounts with follower and post counts, as one flat Clay ready row. The Threads handle is derived from the resolved Instagram handle at no extra discovery cost. Instagram and Threads counts are rounded by Meta and the row carries both the rounded integer and the platform's own display string. Facebook is best effort: Meta serves a login wall to anonymous clients, so blocked is a normal answer there and never a zero. The row also says whether the company homepage links to WhatsApp or Messenger (has_whatsapp_link, whatsapp_url, has_messenger_link, messenger_url). Read only; requires an APIFY_TOKEN and consumes Apify credits per call.",
     annotations: {
       title: "Map Instagram Threads and Facebook Presence",
       readOnlyHint: false,
